@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Neon Bay City 🌴</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="neonbay.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="topleft">
+      <div id="money">$0</div>
+      <div id="mission"></div>
+    </div>
+    <div id="topright">
+      <div id="stars"></div>
+      <div class="bar"><span>HP</span><div><i id="hpbar"></i></div></div>
+      <div class="bar"><span>🚗</span><div><i id="carbar"></i></div></div>
+      <canvas id="minimap" width="150" height="150"></canvas>
+    </div>
+    <div id="speed">0<small> km/h</small></div>
+    <div id="toast"></div>
+    <div id="banner"></div>
+    <div id="keys-hint">WASD / Panah: gerak · E: masuk/keluar mobil · Space: rem tangan / lari</div>
+  </div>
+
+  <div id="touch" class="hidden">
+    <div class="pad padL">
+      <button data-k="left">◀</button>
+      <button data-k="right">▶</button>
+    </div>
+    <div class="pad padR">
+      <button data-k="brake">🛑</button>
+      <button data-k="door">🚪</button>
+      <button data-k="down">▼</button>
+      <button data-k="up">▲</button>
+    </div>
+  </div>
+
+  <div id="start">
+    <div class="box">
+      <p class="tag">kota fiktif · versi ringan</p>
+      <h1>NEON<br>BAY CITY</h1>
+      <p class="sub">Curi mobil, antar paket, kabur dari polisi. 🌴🚓</p>
+      <ul>
+        <li>🚶 <b>WASD / Panah</b> — jalan kaki (Space = lari)</li>
+        <li>🚗 <b>E</b> — masuk / keluar mobil terdekat</li>
+        <li>🏎️ <b>W/S</b> gas &amp; rem · <b>A/D</b> belok · <b>Space</b> rem tangan</li>
+        <li>📦 Ambil &amp; antar paket buat dapet duit</li>
+        <li>🔧 Bengkel hijau: servis + cat ulang ($60, hapus wanted)</li>
+      </ul>
+      <button id="startBtn">▶ MAIN</button>
+      <p class="best" id="best"></p>
+    </div>
+  </div>
+
+  <script src="neonbay.js"></script>
+</body>
+</html>
